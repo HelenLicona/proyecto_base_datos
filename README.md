@@ -35,3 +35,4 @@ Future<void> obtenerClima(String ciudad) async {
     print("Error al obtener el clima.");
   }
 }
+git add README.md
